@@ -1,0 +1,134 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@media screen and (max-width: 720px) {
+    body {
+        background-color: #101010;
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+    header {
+        height: 39px;
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.514);
+
+        display: grid;
+        grid-template-columns: 20px 1fr 2fr 1fr 20px;
+        align-items: center;
+    }
+
+    header img {
+        width: 150px;
+        grid-column: 2;
+    }
+
+    header .rigth {
+        grid-column: 4;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    header .mobile-menu div{
+        background-color: rgba(255, 255, 255, 0.74);
+        height: 2px;
+        width: 17px;
+        margin-bottom: 4px;
+
+        position: relative;
+        top: 3px;
+    }
+
+    header .rigth button {
+        padding: 5px 8px;
+        border-radius: 3px;
+        border: 0;
+        background-color: #C6FB00;
+        font-size: clamp(0.5rem, 2.3vw, 0.8em);
+        font-weight: bold;
+    }
+
+    #primeira-tela{
+        height: 600px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.514);
+        
+        display: grid;
+        grid-template-columns: 20px 1fr 20px;
+        grid-template-rows: 30px 30px 10px 80px 10px 20px 30px 30px 25px 1fr;
+    }
+
+    #primeira-tela .p-academia {
+        grid-area: 2 / 2;
+        color: white;
+        font-size: 13px;
+        background-color: #1E1E1E;
+        width: 290px;
+        padding: 5px 10px;
+        align-content: center;
+        border-radius: 20px;
+    }
+
+
+    #primeira-tela h1 {
+        grid-area: 4 / 2 / 5 / 3;
+        color: white;
+        font-family: "Montserrat", sans-serif;
+        text-transform: uppercase;
+        font-weight: bolder;
+    }
+
+    #primeira-tela .p-treino {
+        grid-area: 6 / 2 / 7 / 3;
+        color: rgba(255, 255, 255, 0.575);
+        font-family: "Montserrat", sans-serif;
+        font-size: .8em;
+        font-weight: 500;
+    }
+
+    #primeira-tela .botoes {
+        grid-area: 8 / 2 / 9 / 3;
+        display: flex;
+        gap: 10px;
+    }
+
+    #primeira-tela .botoes .matri {
+        background-color: #C6FB00;
+        border: 0;
+        padding: 6px 21px;
+        border-radius: 5px;
+        font-weight: 600;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    #primeira-tela .botoes .plan {
+        background-color: #10101000;
+        border: 1px solid #2e2e2e;
+        color: #646464;
+        padding: 6px 15px;
+        border-radius: 5px;
+    }
+
+    #primeira-tela .p-alunos {
+        grid-area: 9 / 2 / 10 / 3;
+    }
+
+    #primeira-tela .image{
+        grid-area: 5 / 2 / 11 / 4;
+        overflow: hidden;
+        justify-self: end;
+    }
+
+    #primeira-tela .image img {
+        width: 480px;
+        transform: translateY(-40px);
+    }
+    
+}
