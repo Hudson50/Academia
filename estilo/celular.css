@@ -423,8 +423,9 @@
 
     #quarta-tela {
         display: grid;
-        grid-template-columns: 20px repeat(3, 1fr) 20px;
+        grid-template-columns: 10px repeat(3, 1fr) 10px;
         grid-template-rows: 40px 25px 40px 1fr 40px;
+        gap: 5px;
     }
 
 
@@ -455,31 +456,79 @@
     #quarta-tela > h2 {
         color: white;
         grid-area: 3 / 2 / 4 / 5;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.3em;
     }
 
-    .plan {
+    .bloco-plan {
         background-color: #202020;
         border-radius: 10px;
         padding: 10px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
     }
 
-    .plan p {
+    .bloco-plan p {
         color: rgba(255, 255, 255, 0.555);
-        font-size: 13px;
+        font-size: 11px;
         font-family: "Montserrat", sans-serif;
+        margin-bottom: 5px;
     }
 
-    .plan h2 {
+    .bloco-plan h2 {
         color: #C6FB00;
-        font-size: 20px;
+        font-size: clamp(0.8em, 3.4vw, 2em);
         font-family: "Montserrat", sans-serif;
+        margin-bottom: 5px;
     }
 
-    .plan .destaque {
+    .bloco-plan button {
+        background-color: rgba(255, 255, 255, 0);
+        border: 1px solid rgba(255, 255, 255, 0.308);
+        border-radius: 5px;
+        padding: 5px 10px;
+        color: rgba(255, 255, 255, 0.788);
+    }
+
+    .bloco-plan .green {
+        background-color: #C6FB00;
+        color: #101010;
+        font-weight: bold;
+    }
+
+    .bloco-plan .destaque {
         font-family: "Montserrat", sans-serif;
         font-size: 13px;
         color: rgba(255, 255, 255, 0.788);
         font-weight: lighter;
+    }
+
+    #quarta-tela .check {
+        position: relative;
+    }
+
+    #quarta-tela .check li {
+        list-style: none;
+        padding-left: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.7em;
+    }
+
+    #quarta-tela .check li::before {
+        content: "\2713";
+        /* Símbolo do check (também pode usar '✓') */
+        position: absolute;
+        left: 0;
+        top: 1;
+        color: #28a745;
+        /* Cor do check (ex: verde) */
+        font-weight: 100;
+        font-size: 13px;
+        
     }
 
     #quarta-tela .mensal {
@@ -488,9 +537,17 @@
 
     #quarta-tela .trimestral {
         grid-area: 4 / 3 / 5 / 4;
+        border: 1px solid #c5fb00b9;
+        box-shadow: 0 0 10px 2px #c5fb0042;
+        z-index: 1;
     }
 
     #quarta-tela .anual {
         grid-area: 4 / 4 / 5 / 5;
+    }
+
+    #quinta-tela {
+        background-color: #19191B;
+        display: grid;
     }
 }
