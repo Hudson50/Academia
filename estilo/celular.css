@@ -60,10 +60,23 @@
     #primeira-tela {
         height: 600px;
         border-bottom: 1px solid rgba(255, 255, 255, 0.514);
+        position: relative;
 
         display: grid;
         grid-template-columns: 20px 1fr 20px;
         grid-template-rows: 30px 30px 10px 80px 10px 20px 30px 30px 30px 1fr;
+    }
+
+    #primeira-tela::before {
+        content: "";
+        position: absolute;
+        inset: 0px;
+
+        background: url("../imagens/pexels-marius-aholou-193600353-11433059.jpg") no-repeat center center;
+        background-size: cover;
+        opacity: 0.50;
+        filter: blur(1px);
+        z-index: -1;
     }
 
     #primeira-tela .p-academia {
@@ -142,6 +155,7 @@
         grid-area: 5 / 2 / 11 / 4;
         overflow: hidden;
         justify-self: end;
+        display: none;
     }
 
     #primeira-tela .image img {
@@ -549,5 +563,9 @@
     #quinta-tela {
         background-color: #19191B;
         display: grid;
+    }
+
+    #quinta-tela .map {
+        display: none;
     }
 }
