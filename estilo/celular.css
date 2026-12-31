@@ -13,6 +13,7 @@
         box-sizing: border-box;
         font-family: Arial, Helvetica, sans-serif;
     }
+
     @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
     header {
@@ -37,7 +38,7 @@
         justify-content: space-around;
     }
 
-    header .mobile-menu div{
+    header .mobile-menu div {
         background-color: rgba(255, 255, 255, 0.74);
         height: 2px;
         width: 17px;
@@ -52,14 +53,14 @@
         border-radius: 3px;
         border: 0;
         background-color: #C6FB00;
-        font-size: clamp(0.5rem, 2.3vw, 0.8em);
+        font-size: clamp(0.5rem, 2.3vw, 0.7em);
         font-weight: bold;
     }
 
-    #primeira-tela{
+    #primeira-tela {
         height: 600px;
         border-bottom: 1px solid rgba(255, 255, 255, 0.514);
-        
+
         display: grid;
         grid-template-columns: 20px 1fr 20px;
         grid-template-rows: 30px 30px 10px 80px 10px 20px 30px 30px 30px 1fr;
@@ -137,7 +138,7 @@
         height: 15px;
     }
 
-    #primeira-tela .image{
+    #primeira-tela .image {
         grid-area: 5 / 2 / 11 / 4;
         overflow: hidden;
         justify-self: end;
@@ -190,7 +191,8 @@
         height: 100%;
         background-color: #202020;
         border-radius: 10px;
-        border: 1px solid #202020;
+        border: 1px solid #272727;
+        box-shadow: 0 0 20px 3px rgba(255, 255, 255, 0.068);
     }
 
     .musculacao .rigth {
@@ -204,7 +206,8 @@
         font-size: clamp(0.5rem, 2.3vw, 0.9em);
         line-height: 20px;
     }
-    .musculacao .left img{
+
+    .musculacao .left img {
         width: 100%;
         border-radius: 10px 10px 0px 0px
     }
@@ -213,9 +216,9 @@
         padding: 0px 10px 10px 10px;
         color: white;
         font-family: "Montserrat", sans-serif;
-        
+
     }
-    
+
     .musculacao .left .text-musc h3 {
         color: rgba(255, 255, 255, 0.904);
         margin-bottom: 5px;
@@ -248,10 +251,11 @@
         height: 100%;
         background-color: #202020;
         border-radius: 10px;
-        border: 1px solid #202020;
+        border: 1px solid #272727;
+        box-shadow: 0 0 20px 3px rgba(255, 255, 255, 0.068);
     }
 
-    .cardio .right img{
+    .cardio .right img {
         width: 100%;
         border-radius: 10px 10px 0px 0px
     }
@@ -261,7 +265,7 @@
         color: white;
         font-family: "Montserrat", sans-serif;
     }
-    
+
     .cardio .right .text-musc h3 {
         color: rgba(255, 255, 255, 0.904);
         margin-bottom: 5px;
@@ -271,8 +275,9 @@
         color: rgba(255, 255, 255, 0.541);
     }
 
-    #terceira-tela{
+    #terceira-tela {
         height: 100%;
+        background-color: #171717;
 
 
         display: grid;
@@ -320,7 +325,7 @@
         height: 200px;
     }
 
-    #terceira-tela .img1{
+    #terceira-tela .img1 {
         background: url("../imagens/imagem1.jpg") no-repeat center center;
         background-size: cover;
         width: 100%;
@@ -328,7 +333,7 @@
         grid-area: 4 / 2 / 5 / 3;
     }
 
-    #terceira-tela .img2{
+    #terceira-tela .img2 {
         background: url("../imagens/imagem2.jpg") no-repeat center center;
         background-size: cover;
         width: 100%;
@@ -336,7 +341,7 @@
         grid-area: 4 / 3 / 5 / 4;
     }
 
-    #terceira-tela .img3{
+    #terceira-tela .img3 {
         background: url("../imagens/imagem3.jpg") no-repeat center center;
         background-size: cover;
         width: 100%;
@@ -345,7 +350,7 @@
         grid-area: 5 / 2 / 6 / 3;
     }
 
-    #terceira-tela .img4{
+    #terceira-tela .img4 {
         background: url("../imagens/imagem4.jpg") no-repeat center center;
         background-size: cover;
         width: 100%;
@@ -354,4 +359,138 @@
         grid-area: 5 / 3 / 6 / 4;
     }
 
+    #terceira-tela .twoarea {
+
+
+        grid-area: 7 / 2 / 8 / 3;
+    }
+
+    #terceira-tela .bloco {
+        background-color: #202020;
+        border-radius: 10px;
+        padding: 0px 20px;
+        border: 1px solid #c5fb008f;
+        box-shadow: 0 0 10px 2px #c5fb0025;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    #terceira-tela .bloco h1 {
+        color: #C6FB00;
+        font-size: 2em;
+    }
+
+    #terceira-tela .bloco p {
+        font-size: 85%;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    #terceira-tela .onefivequalidade {
+        grid-area: 7 / 3 / 8 / 4;
+    }
+
+    #terceira-tela .hundredcertf {
+        grid-area: 8 / 2 / 9 / 3;
+    }
+
+    #terceira-tela .check {
+        grid-area: 8 / 3 / 9 / 4;
+        position: relative;
+        padding-top: 10px;
+    }
+
+    #terceira-tela .check li {
+        list-style: none;
+        padding-left: 25px;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    #terceira-tela .check li::before {
+        content: "\2713";
+        /* Símbolo do check (também pode usar '✓') */
+        position: absolute;
+        left: 0;
+        top: 1;
+        color: #28a745;
+        /* Cor do check (ex: verde) */
+        font-weight: 100;
+        font-size: 16px;
+        text-indent: 5px;
+    }
+
+    #quarta-tela {
+        display: grid;
+        grid-template-columns: 20px repeat(3, 1fr) 20px;
+        grid-template-rows: 40px 25px 40px 1fr 40px;
+    }
+
+
+    #quarta-tela .p-planos {
+        grid-area: 2 / 3 / 3 / 4;
+        display: flex;
+        justify-content: center;
+    }
+
+    #quarta-tela .p-planos .plan {
+        display: flex;
+        color: white;
+        font-size: 13px;
+        background-color: #1E1E1E;
+        padding: 5px 10px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+        width: 90px;
+        gap: 5px;
+    }
+
+    #quarta-tela .p-planos img {
+        width: 10px;
+        height: 15px;
+    }
+
+    #quarta-tela > h2 {
+        color: white;
+        grid-area: 3 / 2 / 4 / 5;
+    }
+
+    .plan {
+        background-color: #202020;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .plan p {
+        color: rgba(255, 255, 255, 0.555);
+        font-size: 13px;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .plan h2 {
+        color: #C6FB00;
+        font-size: 20px;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .plan .destaque {
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.788);
+        font-weight: lighter;
+    }
+
+    #quarta-tela .mensal {
+        grid-area: 4 / 2 / 5 / 3;
+    }
+
+    #quarta-tela .trimestral {
+        grid-area: 4 / 3 / 5 / 4;
+    }
+
+    #quarta-tela .anual {
+        grid-area: 4 / 4 / 5 / 5;
+    }
 }
