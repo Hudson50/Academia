@@ -1,0 +1,151 @@
+@charset "UTF-8";
+
+
+
+header {
+    height: 39px;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.26);
+    padding: 0 20px;
+    background-color: #101010;
+
+    display: grid;
+    grid-template-columns: 20px 1fr 2fr 1fr 20px;
+    align-items: center;
+}
+
+header img {
+    width: 40px;
+    grid-column: 2;
+}
+
+header .rigth {
+    grid-column: 4;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+header .mobile-menu div {
+    display: none;
+}
+
+header .rigth button {
+    padding: 5px 8px;
+    border-radius: 3px;
+    border: 0;
+    background-color: #C6FB00;
+    font-size: clamp(0.5rem, 2.3vw, 0.7em);
+}
+
+header ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-size: clamp(0.5rem, 2.3vw, 0.7em);
+    justify-content: center;
+}
+
+header ul li a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+#primeira-tela {
+    height: 685px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.26);
+    position: relative;
+    
+    display: grid;
+    grid-template-columns: 90px repeat(2, 1fr) 90px;
+    grid-template-rows: 160px 30px 10px 150px 40px 55px 40px 40px 160px;
+}
+
+#primeira-tela::before {
+        content: "";
+        position: absolute;
+        inset: 0px;
+
+        background: url("../imagens/pexels-marius-aholou-193600353-11433059.jpg") no-repeat center center;
+        background-size: cover;
+        opacity: 0.50;
+        filter: blur(1px);
+        z-index: -1;
+    }
+
+#primeira-tela .p-academia {
+    grid-area: 2 / 2 / 3 / 4 ;
+    margin: auto auto auto 0;
+    display: flex;
+    background-color: #1E1E1E;
+    height: 100%;
+    border-radius: 100px;
+    color: white;
+    align-items: center;
+    padding: 0 20px;
+    gap: 5px;
+}
+
+#primeira-tela .p-academia img {
+    width: 10px;
+    height: 15px;
+}
+
+
+#primeira-tela h1 {
+    grid-area: 4 / 2 / 5 / 3;
+    font-size: clamp(1.7rem, 3vw, 3.4em);
+    font-family: "Montserrat", sans-serif;
+    text-transform: uppercase;
+    color: white;
+    align-self: center;
+}
+
+#primeira-tela > p {
+    grid-area: 5 / 2 / 6 / 3;
+    color: rgba(255, 255, 255, 0.596);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1em;
+}
+
+#primeira-tela .botoes {
+    grid-area: 7 / 2 / 8 / 3;
+    display: flex;
+    gap: 20px;
+}
+
+#primeira-tela .botoes .matri {
+    background-color: #C6FB00;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.7em;
+}
+
+#primeira-tela .botoes .plan {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.342);
+    color: rgba(255, 255, 255, 0.788);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.7em;
+}
+
+#primeira-tela .p-alunos {
+    grid-area: 8 / 2 / 9 / 3;
+    display: flex;
+    align-items: end;
+    color: rgba(255, 255, 255, 0.678);
+    font-size: 0.8em;
+}
+
+#primeira-tela .p-alunos img {
+    width: 15px;
+    height: 15px;
+}

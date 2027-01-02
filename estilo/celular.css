@@ -1,9 +1,7 @@
 @charset "UTF-8";
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
-@media screen and (max-width: 720px) {
-    body {
+body {
         background-color: #101010;
     }
 
@@ -16,6 +14,8 @@
 
     @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+
+@media screen and (max-width: 720px) {
     header {
         height: 39px;
         width: 100%;
@@ -37,12 +37,17 @@
         align-items: center;
         justify-content: space-around;
     }
+    
+    header .mobile-menu {
+        display: block;
+    }
 
     header .mobile-menu div {
         background-color: rgba(255, 255, 255, 0.74);
         height: 2px;
         width: 17px;
         margin-bottom: 4px;
+        display: block;
 
         position: relative;
         top: 3px;
@@ -55,6 +60,10 @@
         background-color: #C6FB00;
         font-size: clamp(0.5rem, 2.3vw, 0.7em);
         font-weight: bold;
+    }
+
+    header .menu {
+        display: none;
     }
 
     #primeira-tela {
@@ -104,6 +113,7 @@
         font-family: "Montserrat", sans-serif;
         text-transform: uppercase;
         font-weight: bolder;
+        font-size: 2em;
     }
 
     #primeira-tela .p-treino {
@@ -440,6 +450,9 @@
         grid-template-columns: 10px repeat(3, 1fr) 10px;
         grid-template-rows: 40px 25px 40px 1fr 40px;
         gap: 5px;
+
+        background: url("../imagens/image_297fbc2d\ 1.png") no-repeat center 20px;
+        background-size: contain;
     }
 
 
